@@ -1,0 +1,15 @@
+topic,success,seconds,web,papers,claims,supported,sections_found,missing_references,errors
+Applications of AI in Healthcare,True,75.8,9,9,8,0,9,0,1
+Applications of AI in Healthcare,True,53.3,9,9,8,8,9,0,0
+Applications of AI in Healthcare,True,42.0,9,9,8,8,9,0,0
+Machine learning for crop disease detection,True,43.6,9,8,7,5,9,0,0
+Machine learning for crop disease detection,True,54.9,9,8,7,7,9,0,0
+Security risks of large language models,True,59.7,9,9,6,5,9,0,0
+AI tutors in school education,True,53.8,9,6,2,2,9,0,0
+Deep learning for traffic prediction,True,32.4,9,9,4,0,9,0,1
+Deep learning for traffic prediction,True,50.0,9,9,7,3,9,0,0
+Applications of AI in Healthcare,True,58.7,9,8,7,1,9,0,0
+Machine learning for crop disease detection,True,77.6,9,6,5,3,9,0,0
+Security risks of large language models,True,55.0,9,9,7,6,9,0,0
+AI tutors in school education,True,58.4,9,8,8,7,9,0,0
+Deep learning for traffic prediction,True,75.5,9,9,6,5,9,0,0

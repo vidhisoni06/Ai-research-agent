@@ -1,6 +1,26 @@
-.venv/
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Database
 *.db
+*.sqlite3
+
+# Vector database
 chroma_db/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated reports
 test_report.pdf
