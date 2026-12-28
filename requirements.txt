@@ -1,0 +1,11 @@
+streamlit
+langgraph
+tavily-python
+arxiv
+beautifulsoup4
+requests
+sentence-transformers
+chromadb
+reportlab
+python-dotenv
+google-genai
