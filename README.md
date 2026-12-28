@@ -26,7 +26,7 @@ flowchart LR
     E --> F[Report writer]
     F --> G[(SQLite + PDF)]
 ```
-The workflow is built with LangGraph. If planning, searching or analysis fails, it stops and shows the error.
+The workflow is built with LangGraph. If planning, searching or analysis fails, it stops and shows the error. 
 
 ## Tech stack
 Python 3.13 · Streamlit · LangGraph · Google Gemini API · Tavily API · arXiv API · BeautifulSoup · Sentence Transformers · ChromaDB · ReportLab · SQLite
